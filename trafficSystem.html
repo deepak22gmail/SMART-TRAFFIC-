@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Traffic System</title>
+    <link rel="stylesheet" href="trafficSystem.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <h2>Smart Traffic System</h2>
+
+    <input type="text" id="vehicleId" placeholder="Vehicle ID">
+    <input type="number" id="speed" placeholder="Speed">
+    <input type="text" id="zone" placeholder="Zone">
+
+    <label>
+        <input type="checkbox" id="emergency"> Emergency Vehicle
+    </label>
+
+    <button onclick="processEvent()">Process Event</button>
+
+    <div id="output"></div>
+
+    <hr>
+
+    <h3>Search Vehicle</h3>
+    <input type="text" id="searchId" placeholder="Enter Vehicle ID">
+    <button onclick="searchVehicle()">Search</button>
+
+    <hr>
+
+    <h3>All Violations</h3>
+    <button onclick="loadViolations()">Load Data</button>
+
+    <table id="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Vehicle</th>
+                <th>Speed</th>
+                <th>Zone</th>
+                <th>Fine</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h3>Zone-wise Fine Chart</h3>
+    <canvas id="chart"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="trafficSystem.js"></script>
+
+</body>
+</html>
