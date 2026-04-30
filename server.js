@@ -10,7 +10,7 @@ app.use(express.static(__dirname));
 
 // DB connection
 const db = mysql.createConnection({
-    host: "'host.docker.internal'",
+    host: "host.docker.internal",
     user: "test",
     password: "1234",
     database: "smart_traffic",
