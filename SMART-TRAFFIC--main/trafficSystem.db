@@ -1,0 +1,12 @@
+CREATE DATABASE smart_traffic;
+
+USE smart_traffic;
+
+CREATE TABLE violations (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    vehicle_id VARCHAR(50),
+    speed DOUBLE,
+    zone VARCHAR(100),
+    fine INT,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
